@@ -1,1 +1,1 @@
-This reposit is used onlybfor distribution of the BodySegAI software
+This reposit is used only for distribution of the BodySegAI software
